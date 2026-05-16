@@ -4,10 +4,7 @@ import 'dart:isolate';
 
 import 'package:flutter/services.dart';
 
-import 'package:youtipie/class/cache_details.dart';
-import 'package:youtipie/class/publish_time.dart';
-import 'package:youtipie/core/enum.dart';
-import 'package:youtipie/youtipie.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/base/generator_base.dart';
 import 'package:namida/base/ports_provider.dart';

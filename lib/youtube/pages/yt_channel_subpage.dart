@@ -6,25 +6,7 @@ import 'package:flutter/rendering.dart';
 
 import 'package:photo_view/photo_view.dart';
 import 'package:photo_view/photo_view_gallery.dart';
-import 'package:youtipie/class/channels/channel_about_link.dart';
-import 'package:youtipie/class/channels/channel_home_section.dart';
-import 'package:youtipie/class/channels/channel_info.dart';
-import 'package:youtipie/class/channels/channel_page_about.dart';
-import 'package:youtipie/class/channels/channel_page_result.dart';
-import 'package:youtipie/class/channels/channel_tab.dart';
-import 'package:youtipie/class/channels/channel_tab_result.dart';
-import 'package:youtipie/class/execute_details.dart';
-import 'package:youtipie/class/items_sort.dart';
-import 'package:youtipie/class/publish_time.dart';
-import 'package:youtipie/class/result_wrapper/list_wrapper_base.dart';
-import 'package:youtipie/class/stream_info_item/stream_info_item.dart';
-import 'package:youtipie/class/stream_info_item/stream_info_item_short.dart';
-import 'package:youtipie/class/thumbnail.dart';
-import 'package:youtipie/class/youtipie_feed/channel_info_item.dart';
-import 'package:youtipie/class/youtipie_feed/playlist_basic_info.dart';
-import 'package:youtipie/class/youtipie_feed/playlist_info_item.dart';
-import 'package:youtipie/core/extensions.dart';
-import 'package:youtipie/youtipie.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/base/pull_to_refresh.dart';
 import 'package:namida/base/youtube_channel_controller.dart';

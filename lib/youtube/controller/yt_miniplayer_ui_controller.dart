@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'package:youtipie/core/enum.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/controller/miniplayer_controller.dart';
 import 'package:namida/controller/navigator_controller.dart';

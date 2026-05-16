@@ -1,9 +1,6 @@
 import 'package:flutter/foundation.dart';
 
-import 'package:youtipie/class/stream_info_item/stream_info_item.dart';
-import 'package:youtipie/class/streams/audio_stream.dart';
-import 'package:youtipie/class/streams/video_stream.dart';
-import 'package:youtipie/class/youtipie_feed/playlist_basic_info.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/core/utils.dart';
 import 'package:namida/youtube/class/download_task_base.dart';

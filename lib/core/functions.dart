@@ -9,12 +9,10 @@ import 'package:flutter/material.dart';
 
 import 'package:calendar_date_picker2/calendar_date_picker2.dart';
 import 'package:history_manager/history_manager.dart';
-import 'package:namico_subscription_manager/core/enum.dart';
-import 'package:playlist_manager/module/playlist_id.dart';
-import 'package:playlist_manager/playlist_manager.dart';
-import 'package:youtipie/class/execute_details.dart';
-import 'package:youtipie/core/extensions.dart' show ThumbnailPickerExt;
+import 'package:namida/stubs/namico_subscription_manager_stub.dart'; // REMOVED: private dependency
+import 'package:namida/stubs/playlist_manager_stub.dart';
 
+import 'package:namida/stubs/youtipie_stub.dart' show ThumbnailPickerExt;
 import 'package:namida/class/folder.dart';
 import 'package:namida/class/queue.dart';
 import 'package:namida/class/queue_insertion.dart';

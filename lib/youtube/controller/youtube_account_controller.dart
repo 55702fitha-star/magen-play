@@ -2,15 +2,12 @@
 
 import 'dart:async';
 
-import 'package:namico_login_manager/namico_login_manager.dart';
-import 'package:namico_subscription_manager/class/supabase_sub.dart';
-import 'package:namico_subscription_manager/class/support_tier.dart';
-import 'package:namico_subscription_manager/core/enum.dart';
-import 'package:namico_subscription_manager/namico_subscription_manager.dart';
-import 'package:youtipie/class/youtipie_feed/channel_info_item.dart';
-import 'package:youtipie/core/enum.dart';
-import 'package:youtipie/managers/acount_manager.dart';
-import 'package:youtipie/youtipie.dart' hide logger;
+import 'package:namida/stubs/namico_login_manager_stub.dart'; // REMOVED: private dependency
+// REMOVED: private dependency - supabase_sub (imported via stub)
+// REMOVED: private dependency - support_tier (imported via stub)
+// REMOVED: private dependency - enum (imported via stub)
+import 'package:namida/stubs/namico_subscription_manager_stub.dart'; // REMOVED: private dependency
+import 'package:namida/stubs/youtipie_stub.dart' hide logger;
 
 import 'package:namida/class/route.dart';
 import 'package:namida/controller/connectivity.dart';

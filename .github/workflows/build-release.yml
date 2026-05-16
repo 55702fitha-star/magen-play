@@ -1,0 +1,81 @@
+name: Build Magen Play APK
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          fetch-depth: 0
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'zulu'
+          java-version: '17'
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.41.7'
+          channel: 'stable'
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Generate l10n
+        run: flutter gen-l10n
+
+      - name: Build APK (arm64-v8a)
+        run: flutter build apk --release --target-platform android-arm64
+
+      - name: List output files
+        run: ls -la build/app/outputs/flutter-apk/
+
+      - name: Rename APK
+        run: |
+          cp build/app/outputs/flutter-apk/app-arm64-v8a-release.apk build/app/outputs/flutter-apk/MagenPlay-arm64-v8a.apk
+
+      - name: Upload APK to Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: "v1.0.0-video-ringtone"
+          name: "Magen Play v1.0.0 - Video Ringtone Support"
+          body: |
+            ## Magen Play - مشغل الموسيقى مع دعم رنين الفيديو
+
+            ### ميزات جديدة:
+            - 🎬 **رنين الفيديو**: يمكنك الآن اختيار ملف فيديو وتعيين صوته كنغمة رنين للهاتف
+            - 🎵 جميع ميزات Namida الأصلية محفوظة
+
+            ### جهاز مدعوم:
+            - Honor X6c (arm64-v8a)
+            - جميع أجهزة Android 7.0+ بمعمارية ARM64
+
+            ### طريقة الاستخدام:
+            1. افتح التطبيق
+            2. اضغط مطولاً على أي مقطع صوتي
+            3. اختر "تعيين كـ" (Set As)
+            4. اختر "رنين فيديو" (Video Ringtone)
+            5. اختر ملف الفيديو المطلوب
+            6. اضغط "تأكيد" (Confirm)
+
+            ### التثبيت:
+            1. حمّل ملف APK
+            2. فعّل التثبيت من مصادر غير معروفة في إعدادات الجهاز
+            3. افتح ملف APK واتبع خطوات التثبيت
+          files: |
+            build/app/outputs/flutter-apk/MagenPlay-arm64-v8a.apk
+          draft: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

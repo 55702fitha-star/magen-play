@@ -1,9 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'package:youtipie/class/result_wrapper/notification_result.dart';
-import 'package:youtipie/class/stream_info_item/stream_info_item_notification.dart';
-import 'package:youtipie/core/enum.dart';
-import 'package:youtipie/youtipie.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/core/dimensions.dart';
 import 'package:namida/core/enums.dart';

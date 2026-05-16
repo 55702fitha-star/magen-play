@@ -3,7 +3,7 @@ import 'dart:isolate';
 import 'dart:math' as math;
 
 import 'package:intl/intl.dart';
-import 'package:playlist_manager/playlist_manager.dart';
+import 'package:namida/stubs/playlist_manager_stub.dart';
 
 import 'package:namida/base/ports_provider.dart';
 import 'package:namida/base/tracks_search_wrapper.dart';

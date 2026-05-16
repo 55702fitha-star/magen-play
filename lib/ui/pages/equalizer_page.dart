@@ -3,7 +3,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
-import 'package:basic_audio_handler/basic_audio_handler.dart';
+import 'package:namida/stubs/basic_audio_handler_stub.dart';
 import 'package:just_audio/just_audio.dart';
 
 import 'package:namida/class/track.dart';

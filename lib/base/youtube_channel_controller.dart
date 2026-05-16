@@ -1,10 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'package:youtipie/class/channels/channel_page_result.dart';
-import 'package:youtipie/class/channels/channel_tab_result.dart';
-import 'package:youtipie/class/execute_details.dart';
-import 'package:youtipie/class/stream_info_item/stream_info_item.dart';
-import 'package:youtipie/youtipie.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/base/youtube_streams_manager.dart';
 import 'package:namida/controller/current_color.dart';

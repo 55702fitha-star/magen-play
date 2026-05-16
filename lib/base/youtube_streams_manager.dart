@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'package:youtipie/class/result_wrapper/list_wrapper_base.dart';
-import 'package:youtipie/class/stream_info_item/stream_info_item.dart';
-import 'package:youtipie/class/youtipie_feed/yt_feed_base.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/core/extensions.dart';
 import 'package:namida/core/icon_fonts/broken_icons.dart';

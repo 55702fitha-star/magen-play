@@ -1,7 +1,7 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 
-import 'package:youtipie/class/youtipie_description/youtipie_description.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/class/route.dart';
 import 'package:namida/controller/player_controller.dart';

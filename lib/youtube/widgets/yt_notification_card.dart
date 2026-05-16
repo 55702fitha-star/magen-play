@@ -2,10 +2,8 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
-import 'package:playlist_manager/module/playlist_id.dart';
-import 'package:youtipie/class/result_wrapper/notification_result.dart';
-import 'package:youtipie/class/stream_info_item/stream_info_item_notification.dart';
-import 'package:youtipie/youtipie.dart';
+import 'package:namida/stubs/playlist_manager_stub.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/controller/player_controller.dart';
 import 'package:namida/controller/time_ago_controller.dart';

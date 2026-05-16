@@ -3,14 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import 'package:super_sliver_list/super_sliver_list.dart';
-import 'package:youtipie/class/channels/channel_info.dart';
-import 'package:youtipie/class/execute_details.dart';
-import 'package:youtipie/class/result_wrapper/search_result.dart';
-import 'package:youtipie/class/search_suggestion_info.dart';
-import 'package:youtipie/class/stream_info_item/stream_info_item.dart';
-import 'package:youtipie/class/stream_info_item/stream_info_item_short.dart';
-import 'package:youtipie/class/youtipie_feed/playlist_info_item.dart';
-import 'package:youtipie/youtipie.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/controller/connectivity.dart';
 import 'package:namida/controller/current_color.dart';

@@ -5,8 +5,7 @@ import 'package:flutter/material.dart';
 
 import 'package:just_audio/just_audio.dart';
 import 'package:namico_db_wrapper/namico_db_wrapper.dart';
-import 'package:youtipie/class/streams/video_stream.dart';
-import 'package:youtipie/class/streams/video_streams_result.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/base/audio_handler.dart';
 import 'package:namida/class/media_info.dart';

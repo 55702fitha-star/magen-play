@@ -2,9 +2,9 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:history_manager/history_manager.dart';
-import 'package:playlist_manager/module/playlist_id.dart';
-import 'package:playlist_manager/playlist_manager.dart';
-import 'package:youtipie/core/url_utils.dart';
+import 'package:namida/stubs/playlist_manager_stub.dart';
+
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/class/track.dart';
 import 'package:namida/class/video.dart';

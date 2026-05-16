@@ -3,7 +3,7 @@ import 'dart:io';
 
 import 'package:history_manager/history_manager.dart';
 import 'package:intl/intl.dart';
-import 'package:playlist_manager/playlist_manager.dart';
+import 'package:namida/stubs/playlist_manager_stub.dart';
 
 import 'package:namida/class/faudiomodel.dart';
 import 'package:namida/class/folder.dart';

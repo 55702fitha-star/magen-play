@@ -3,12 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
 
-import 'package:youtipie/class/cache_details.dart';
-import 'package:youtipie/class/execute_details.dart';
-import 'package:youtipie/class/items_sort.dart';
-import 'package:youtipie/class/map_serializable.dart';
-import 'package:youtipie/class/result_wrapper/list_wrapper_base.dart';
-import 'package:youtipie/core/enum.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/base/pull_to_refresh.dart';
 import 'package:namida/class/route.dart';

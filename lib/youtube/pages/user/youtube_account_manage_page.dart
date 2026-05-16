@@ -3,11 +3,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
-import 'package:namico_login_manager/namico_login_manager.dart';
-import 'package:namico_subscription_manager/core/enum.dart';
-import 'package:namico_subscription_manager/namico_subscription_manager.dart';
-import 'package:youtipie/class/youtipie_feed/channel_info_item.dart';
-import 'package:youtipie/youtipie.dart';
+import 'package:namida/stubs/namico_login_manager_stub.dart'; // REMOVED: private dependency
+import 'package:namida/stubs/namico_subscription_manager_stub.dart'; // REMOVED: private dependency
+// REMOVED: private dependency - namico_subscription_manager (imported via stub)
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/class/route.dart';
 import 'package:namida/controller/navigator_controller.dart';

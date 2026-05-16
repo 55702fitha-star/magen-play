@@ -7,7 +7,7 @@ import 'dart:isolate';
 import 'package:flutter/material.dart';
 
 import 'package:rhttp/rhttp.dart';
-import 'package:youtipie/class/thumbnail.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/base/ports_provider.dart';
 import 'package:namida/class/http_manager.dart';

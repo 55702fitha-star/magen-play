@@ -1,17 +1,8 @@
 import 'package:flutter/material.dart';
 
 import 'package:flex_list/flex_list.dart';
-import 'package:playlist_manager/module/playlist_id.dart';
-import 'package:youtipie/class/execute_details.dart';
-import 'package:youtipie/class/result_wrapper/list_wrapper_base.dart';
-import 'package:youtipie/class/result_wrapper/playlist_mix_result.dart';
-import 'package:youtipie/class/result_wrapper/playlist_result.dart';
-import 'package:youtipie/class/result_wrapper/playlist_result_base.dart';
-import 'package:youtipie/class/stream_info_item/stream_info_item.dart';
-import 'package:youtipie/class/youtipie_feed/playlist_basic_info.dart';
-import 'package:youtipie/class/youtipie_feed/playlist_info_item.dart';
-import 'package:youtipie/class/youtipie_feed/playlist_info_item_user.dart';
-import 'package:youtipie/youtipie.dart';
+import 'package:namida/stubs/playlist_manager_stub.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/base/pull_to_refresh.dart';
 import 'package:namida/base/youtube_streams_manager.dart';

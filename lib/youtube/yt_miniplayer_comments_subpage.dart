@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'package:super_sliver_list/super_sliver_list.dart';
-import 'package:youtipie/core/enum.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/base/pull_to_refresh.dart';
 import 'package:namida/controller/connectivity.dart';

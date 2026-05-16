@@ -2,16 +2,12 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:audio_service/audio_service.dart';
-import 'package:basic_audio_handler/basic_audio_handler.dart';
+import 'package:namida/stubs/basic_audio_handler_stub.dart';
 import 'package:http_cache_stream/http_cache_stream.dart';
 import 'package:just_audio/just_audio.dart';
-import 'package:playlist_manager/module/playlist_id.dart';
+import 'package:namida/stubs/playlist_manager_stub.dart';
 import 'package:windows_taskbar/windows_taskbar.dart';
-import 'package:youtipie/class/execute_details.dart';
-import 'package:youtipie/class/streams/audio_stream.dart';
-import 'package:youtipie/class/streams/video_stream.dart';
-import 'package:youtipie/class/streams/video_stream_info.dart';
-import 'package:youtipie/class/streams/video_streams_result.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/class/audio_cache_detail.dart';
 import 'package:namida/class/custom_mpv_player.dart';

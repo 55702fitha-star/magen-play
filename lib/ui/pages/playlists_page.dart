@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 
 import 'package:flutter_staggered_animations/flutter_staggered_animations.dart';
-import 'package:playlist_manager/playlist_manager.dart';
+import 'package:namida/stubs/playlist_manager_stub.dart';
 
 import 'package:namida/base/pull_to_refresh.dart';
 import 'package:namida/class/count_per_row.dart';

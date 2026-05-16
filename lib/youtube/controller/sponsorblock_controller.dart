@@ -1,6 +1,4 @@
-import 'package:youtipie/class/execute_details.dart';
-import 'package:youtipie/class/sponsorblock_segment.dart';
-import 'package:youtipie/class/sponsorblock_segments_result.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/controller/player_controller.dart';
 import 'package:namida/controller/settings_controller.dart';

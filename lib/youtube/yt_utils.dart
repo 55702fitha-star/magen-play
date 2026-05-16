@@ -2,19 +2,8 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 
-import 'package:playlist_manager/module/playlist_id.dart';
-import 'package:youtipie/class/comments/comment_info_item.dart';
-import 'package:youtipie/class/comments/comment_info_item_base.dart';
-import 'package:youtipie/class/result_wrapper/comment_reply_result.dart';
-import 'package:youtipie/class/result_wrapper/comment_result.dart';
-import 'package:youtipie/class/stream_info_item/stream_info_item.dart';
-import 'package:youtipie/class/streams/audio_stream.dart';
-import 'package:youtipie/class/streams/video_stream.dart';
-import 'package:youtipie/class/streams/video_streams_result.dart';
-import 'package:youtipie/class/videos/video_result.dart';
-import 'package:youtipie/class/youtipie_feed/playlist_basic_info.dart';
-import 'package:youtipie/core/url_utils.dart';
-import 'package:youtipie/youtipie.dart';
+import 'package:namida/stubs/playlist_manager_stub.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/class/file_parts.dart';
 import 'package:namida/class/route.dart';

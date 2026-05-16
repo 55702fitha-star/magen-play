@@ -8,7 +8,7 @@ import 'package:flutter/material.dart' hide ReorderableListView, ReorderCallback
 import 'package:flutter/rendering.dart' as fr;
 import 'package:flutter/services.dart';
 
-import 'package:basic_audio_handler/basic_audio_handler.dart';
+import 'package:namida/stubs/basic_audio_handler_stub.dart';
 import 'package:calendar_date_picker2/calendar_date_picker2.dart';
 import 'package:checkmark/checkmark.dart';
 import 'package:flutter_animate/flutter_animate.dart';
@@ -19,7 +19,7 @@ import 'package:flutter_tilt/flutter_tilt.dart';
 import 'package:history_manager/history_manager.dart';
 import 'package:like_button/like_button.dart';
 import 'package:photo_view/photo_view.dart';
-import 'package:playlist_manager/playlist_manager.dart';
+import 'package:namida/stubs/playlist_manager_stub.dart';
 import 'package:selectable_autolink_text/selectable_autolink_text.dart';
 import 'package:sleek_circular_slider/sleek_circular_slider.dart';
 import 'package:super_sliver_list/super_sliver_list.dart';

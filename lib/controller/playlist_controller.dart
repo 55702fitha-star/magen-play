@@ -8,7 +8,7 @@ import 'package:flutter/material.dart';
 
 import 'package:namico_db_wrapper/namico_db_wrapper.dart';
 import 'package:path/path.dart' as p;
-import 'package:playlist_manager/playlist_manager.dart';
+import 'package:namida/stubs/playlist_manager_stub.dart';
 
 import 'package:namida/class/file_parts.dart';
 import 'package:namida/class/http_manager.dart';

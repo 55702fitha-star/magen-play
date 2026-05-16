@@ -3,11 +3,7 @@ import 'dart:async';
 import 'package:flutter/widgets.dart';
 
 import 'package:super_sliver_list/super_sliver_list.dart';
-import 'package:youtipie/class/comments/comment_info_item.dart';
-import 'package:youtipie/class/execute_details.dart';
-import 'package:youtipie/class/result_wrapper/comment_reply_result.dart';
-import 'package:youtipie/class/result_wrapper/comment_result.dart';
-import 'package:youtipie/youtipie.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/base/pull_to_refresh.dart';
 import 'package:namida/controller/connectivity.dart';

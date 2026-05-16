@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
 import 'package:history_manager/history_manager.dart';
-import 'package:playlist_manager/module/playlist_id.dart';
+import 'package:namida/stubs/playlist_manager_stub.dart';
 import 'package:sticky_headers/sticky_headers.dart';
-import 'package:youtipie/class/youtipie_feed/playlist_basic_info.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/base/history_days_rebuilder.dart';
 import 'package:namida/class/route.dart';

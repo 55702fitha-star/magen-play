@@ -3,13 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 
-import 'package:youtipie/class/stream_info_item/stream_info_item.dart';
-import 'package:youtipie/class/streams/audio_stream.dart';
-import 'package:youtipie/class/streams/video_stream.dart';
-import 'package:youtipie/class/streams/video_stream_info.dart';
-import 'package:youtipie/class/streams/video_streams_result.dart';
-import 'package:youtipie/class/youtipie_feed/playlist_basic_info.dart';
-import 'package:youtipie/core/extensions.dart' hide ListUtils;
+import 'package:namida/stubs/youtipie_stub.dart' hide ListUtils;
 
 import 'package:namida/class/file_parts.dart';
 import 'package:namida/controller/current_color.dart';

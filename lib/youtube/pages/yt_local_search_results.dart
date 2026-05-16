@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'package:youtipie/class/stream_info_item/stream_info_item.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/controller/navigator_controller.dart';
 import 'package:namida/core/dimensions.dart';

@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 
-import 'package:basic_audio_handler/basic_audio_handler.dart';
+import 'package:namida/stubs/basic_audio_handler_stub.dart';
 import 'package:super_sliver_list/super_sliver_list.dart';
 
 import 'package:namida/base/audio_handler.dart';

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'package:youtipie/core/http.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/base/setting_subpage_provider.dart';
 import 'package:namida/class/route.dart';

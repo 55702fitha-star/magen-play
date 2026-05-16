@@ -5,13 +5,8 @@ import 'package:flutter/material.dart';
 
 import 'package:history_manager/history_manager.dart';
 import 'package:path/path.dart' as p;
-import 'package:playlist_manager/playlist_manager.dart';
-import 'package:youtipie/class/streams/audio_stream.dart';
-import 'package:youtipie/class/streams/video_stream.dart';
-import 'package:youtipie/class/youtipie_feed/playlist_basic_info.dart';
-import 'package:youtipie/core/enum.dart';
-import 'package:youtipie/core/extensions.dart';
-import 'package:youtipie/core/url_utils.dart';
+import 'package:namida/stubs/playlist_manager_stub.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/base/audio_handler.dart';
 import 'package:namida/class/count_per_row.dart';

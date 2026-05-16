@@ -2,12 +2,9 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
-import 'package:playlist_manager/core/enum.dart';
+import 'package:namida/stubs/playlist_manager_stub.dart';
 import 'package:super_sliver_list/super_sliver_list.dart';
-import 'package:youtipie/class/playlist_for_video.dart';
-import 'package:youtipie/class/youtipie_feed/playlist_info_item_user.dart';
-import 'package:youtipie/core/enum.dart';
-import 'package:youtipie/youtipie.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/base/pull_to_refresh.dart';
 import 'package:namida/controller/current_color.dart';

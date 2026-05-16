@@ -4,14 +4,7 @@ import 'dart:isolate';
 
 import 'package:flutter/material.dart';
 
-import 'package:youtipie/class/cache_details.dart';
-import 'package:youtipie/class/publish_time.dart';
-import 'package:youtipie/class/stream_info_item/stream_info_item.dart';
-import 'package:youtipie/class/streams/video_stream_info.dart';
-import 'package:youtipie/class/videos/missing_video_info.dart';
-import 'package:youtipie/class/youtipie_feed/channel_info_item.dart';
-import 'package:youtipie/core/enum.dart';
-import 'package:youtipie/youtipie.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/base/ports_provider.dart';
 import 'package:namida/class/video.dart';

@@ -8,7 +8,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
-import 'package:basic_audio_handler/basic_audio_handler.dart';
+import 'package:namida/stubs/basic_audio_handler_stub.dart';
 import 'package:device_info_plus/device_info_plus.dart';
 import 'package:flutter_udid/flutter_udid.dart';
 import 'package:intl/intl.dart';

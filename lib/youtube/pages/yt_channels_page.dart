@@ -3,17 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import 'package:calendar_date_picker2/calendar_date_picker2.dart';
-import 'package:youtipie/class/channels/channel_info.dart';
-import 'package:youtipie/class/channels/channel_page_result.dart';
-import 'package:youtipie/class/channels/channel_tab.dart';
-import 'package:youtipie/class/channels/channel_tab_result.dart';
-import 'package:youtipie/class/execute_details.dart';
-import 'package:youtipie/class/result_wrapper/channel_user_result.dart';
-import 'package:youtipie/class/result_wrapper/user_channels_all_videos_result.dart';
-import 'package:youtipie/class/stream_info_item/stream_info_item.dart';
-import 'package:youtipie/class/youtipie_feed/yt_feed_base.dart';
-import 'package:youtipie/core/enum.dart';
-import 'package:youtipie/youtipie.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/base/pull_to_refresh.dart';
 import 'package:namida/base/youtube_channel_controller.dart';

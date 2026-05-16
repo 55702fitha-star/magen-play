@@ -8,11 +8,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_volume_controller/flutter_volume_controller.dart' show FlutterVolumeController;
 import 'package:native_device_orientation/native_device_orientation.dart';
 import 'package:screen_brightness/screen_brightness.dart';
-import 'package:youtipie/class/result_wrapper/playlist_result_base.dart';
-import 'package:youtipie/class/streams/endscreens/endscreen_item_base.dart';
-import 'package:youtipie/class/streams/video_streams_result.dart';
-import 'package:youtipie/core/enum.dart';
-import 'package:youtipie/youtipie.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/class/route.dart';
 import 'package:namida/class/track.dart';

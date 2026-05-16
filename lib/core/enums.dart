@@ -12,7 +12,7 @@ import 'package:namida/core/constants.dart';
 import 'package:namida/core/extensions.dart';
 import 'package:namida/core/namida_converter_ext.dart';
 
-export 'package:basic_audio_handler/basic_audio_handler.dart' show PlayerRepeatMode, InterruptionType, InterruptionAction;
+export 'package:namida/stubs/basic_audio_handler_stub.dart' show PlayerRepeatMode, InterruptionType, InterruptionAction;
 export 'package:history_manager/history_manager.dart' show TrackSource;
 
 enum SortType {

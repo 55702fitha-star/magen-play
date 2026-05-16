@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'package:namico_subscription_manager/core/enum.dart';
+import 'package:namida/stubs/namico_subscription_manager_stub.dart'; // REMOVED: private dependency
 
 import 'package:namida/core/extensions.dart';
 import 'package:namida/core/icon_fonts/broken_icons.dart';

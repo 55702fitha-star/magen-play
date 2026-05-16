@@ -9,11 +9,8 @@ import 'dart:ui';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 
-import 'package:playlist_manager/class/favourite_playlist.dart';
-import 'package:youtipie/class/streams/video_stream.dart';
-import 'package:youtipie/class/streams/video_streams_result.dart';
-import 'package:youtipie/core/enum.dart';
-import 'package:youtipie/core/extensions.dart';
+import 'package:namida/stubs/playlist_manager_stub.dart';
+import 'package:namida/stubs/youtipie_stub.dart';
 
 import 'package:namida/base/yt_video_like_manager.dart';
 import 'package:namida/class/track.dart';
