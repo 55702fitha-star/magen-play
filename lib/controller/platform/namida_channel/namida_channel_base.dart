@@ -53,6 +53,8 @@ abstract class NamidaChannel {
 
   Future<bool> setMusicAs({required String path, required List<SetMusicAsAction> types});
 
+  Future<bool> setVideoAsRingtone({required String path});
+
   Future<bool> openSystemEqualizer(int? sessionId);
 
   Future<bool> openNamidaSync(String backupFolder, String musicFoldersJoined);

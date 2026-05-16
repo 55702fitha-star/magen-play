@@ -618,7 +618,7 @@ class _NamidaState extends State<Namida> {
                       key: const Key('namida_app'),
                       debugShowCheckedModeBanner: false,
                       navigatorKey: namida.rootNavigatorKey,
-                      title: 'Namida',
+                      title: 'Magen Play',
                       // restorationScopeId: 'Namida',
                       // -- we use custom logic to avoid context based translations
                       // locale: currentLanguage?.locale,

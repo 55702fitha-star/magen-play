@@ -141,5 +141,12 @@ class _NamidaChannelAndroid extends NamidaChannel {
     SetMusicAsAction.alarm: 4,
     SetMusicAsAction.notification: 2,
     SetMusicAsAction.ringtone: 1,
+    SetMusicAsAction.videoRingtone: 8,
   };
+
+  @override
+  Future<bool> setVideoAsRingtone({required String path}) async {
+    final res = await _channel.invokeMethod<bool?>('setVideoAsRingtone', {'path': path});
+    return res ?? false;
+  }
 }

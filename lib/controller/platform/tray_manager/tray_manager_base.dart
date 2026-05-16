@@ -1,7 +1,7 @@
 part of 'tray_manager.dart';
 
 abstract class NamidaTrayManager {
-  static const String _trayTitle = 'Namida';
+  static const String _trayTitle = 'Magen Play';
 
   final String iconPath;
   const NamidaTrayManager(this.iconPath);

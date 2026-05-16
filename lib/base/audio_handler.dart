@@ -362,9 +362,9 @@ class NamidaAudioVideoHandler<Q extends Playable> extends BasicAudioHandler<Q> {
       try {
         String? title = mediaItem.value?.displayTitle ?? mediaItem.value?.title;
         if (title == null || title.isEmpty) {
-          title = 'Namida';
+          title = 'Magen Play';
         } else {
-          title = '$title • Namida';
+          title = '$title • Magen Play';
         }
         await Future.wait([
           WindowsTaskbar.setWindowTitle(title).ignoreError(),

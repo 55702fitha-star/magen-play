@@ -22,7 +22,7 @@
      </intent>
      </queries>
     <application
-        android:label="Namida"
+        android:label="Magen Play"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher"
         android:appCategory="audio"
@@ -34,7 +34,7 @@
         android:enableOnBackInvokedCallback="false"
         android:largeHeap="true"
     >
-		<!-- SPLASH_AUTO_GENERATED START -->
+                <!-- SPLASH_AUTO_GENERATED START -->
         <activity-alias
             android:enabled="true"
             android:name="com.msob7y.namida.DefaultIcon"
@@ -425,7 +425,7 @@
         <service
             android:name="NamidaQuickSettingsTile"
             android:exported="true"
-            android:label="Namida" 
+            android:label="Magen Play" 
             android:icon="@drawable/ic_stat_musicnote"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
             <meta-data android:name="android.service.quicksettings.TOGGLEABLE_TILE"

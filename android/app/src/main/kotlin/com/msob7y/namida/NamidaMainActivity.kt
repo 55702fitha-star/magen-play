@@ -117,6 +117,15 @@ class NamidaMainActivity : FlutterActivity() {
           }
         }
 
+        "setVideoAsRingtone" -> {
+          val path = call.argument<String?>("path")
+          if (path != null) {
+            result.success(setVideoAsRingtone(path, true))
+          } else {
+            result.success(false)
+          }
+        }
+
         "setMonoAudio" -> {
           // -- not really supported, open accessibility instead
           try {
@@ -154,7 +163,7 @@ class NamidaMainActivity : FlutterActivity() {
           }
         }
 
-				// SPLASH_AUTO_GENERATED START
+                                // SPLASH_AUTO_GENERATED START
         "changeAppIcon" -> {
           val key = call.argument<String>("key")
           val nativeIcon = when (key) {
@@ -408,6 +417,7 @@ class NamidaMainActivity : FlutterActivity() {
 
   private var SET_AS_LATEST_FILE_PATH: String? = null
   private var SET_AS_LATEST_TYPES: List<Int>? = null
+  private var SET_VIDEO_AS_LATEST_FILE_PATH: String? = null
 
   private fun setMusicAs(path: String, types: List<Int>, requestPermission: Boolean): Boolean {
     val hasPermission = checkSystemWritePermission(path, types, requestPermission)
@@ -475,17 +485,46 @@ class NamidaMainActivity : FlutterActivity() {
         if (SET_AS_LATEST_FILE_PATH != null && SET_AS_LATEST_TYPES != null) {
           setMusicAs(SET_AS_LATEST_FILE_PATH!!, SET_AS_LATEST_TYPES!!, false)
         }
+        if (SET_VIDEO_AS_LATEST_FILE_PATH != null) {
+          setVideoAsRingtone(SET_VIDEO_AS_LATEST_FILE_PATH!!, false)
+        }
       } else {
         showToast("Couldn't set, permission wasn't granted", 3)
       }
       SET_AS_LATEST_FILE_PATH = null
       SET_AS_LATEST_TYPES = null
+      SET_VIDEO_AS_LATEST_FILE_PATH = null
     } else if (requestCode == NamidaRequestCodes.REQUEST_CODE_FILES_PICKER) {
       if (resultCode == RESULT_OK) {
         FileSysPicker.onPickerResult(data, storageUtils)
       } else if (resultCode == RESULT_CANCELED) {
         FileSysPicker.finishWithSuccess(mutableListOf())
       }
+    }
+  }
+
+  // ------- VIDEO RINGTONE -------
+
+  private fun setVideoAsRingtone(path: String, requestPermission: Boolean): Boolean {
+    val hasPermission = checkSystemWritePermission(path, listOf(RingtoneManager.TYPE_RINGTONE), requestPermission)
+    if (!hasPermission) {
+      SET_VIDEO_AS_LATEST_FILE_PATH = path
+      return false
+    }
+
+    val videoFile = File(path)
+    if (!videoFile.exists()) {
+      showToast("Video file not found: $path", 3)
+      return false
+    }
+
+    val res = RingtoneController().setVideoAsRingtone(context, videoFile, RingtoneManager.TYPE_RINGTONE)
+    if (res != null) {
+      showToast("Error setting video as ringtone: ${res.message}", 3)
+      return false
+    } else {
+      showToast("Successfully set video audio as ringtone", 3)
+      return true
     }
   }
 

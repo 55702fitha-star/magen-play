@@ -91,6 +91,12 @@ class _NamidaChannelLinux extends NamidaChannel {
   }
 
   @override
+  Future<bool> setVideoAsRingtone({required String path}) async {
+    // -- unsupported
+    return false;
+  }
+
+  @override
   Future<bool> openSystemEqualizer(int? sessionId) async {
     // -- unsupported
     return false;

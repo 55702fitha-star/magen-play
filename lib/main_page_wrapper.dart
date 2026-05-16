@@ -416,7 +416,7 @@ class NamidaDesktopAppBarState extends State<NamidaDesktopAppBar> with WindowLis
 
   @override
   Widget build(BuildContext context) {
-    final title = 'Namida';
+    final title = 'Magen Play';
     final height = WindowController.instance?.windowTitleBarHeightIfActive;
 
     final appBarTheme = AppBarTheme.of(context);

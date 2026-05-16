@@ -813,6 +813,7 @@ enum SetMusicAsAction {
   ringtone,
   notification,
   alarm,
+  videoRingtone,
 }
 
 enum YTSeekActionMode {

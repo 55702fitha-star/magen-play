@@ -2376,6 +2376,7 @@ extension SetMusicAsActionL10n on SetMusicAsAction {
     SetMusicAsAction.ringtone => lang.ringtone,
     SetMusicAsAction.notification => lang.notification,
     SetMusicAsAction.alarm => lang.alarm,
+    SetMusicAsAction.videoRingtone => lang.videoRingtone,
   };
 }
 

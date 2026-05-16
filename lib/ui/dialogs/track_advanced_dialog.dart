@@ -17,6 +17,7 @@ import 'package:namida/controller/history_controller.dart';
 import 'package:namida/controller/indexer_controller.dart';
 import 'package:namida/controller/navigator_controller.dart';
 import 'package:namida/controller/platform/namida_channel/namida_channel.dart';
+import 'package:namida/controller/platform/namida_storage/namida_storage.dart';
 import 'package:namida/controller/search_sort_controller.dart';
 import 'package:namida/core/constants.dart';
 import 'package:namida/core/dimensions.dart';
@@ -473,7 +474,7 @@ void showTrackAdvancedDialog({
             CustomListTile(
               passedColor: colorScheme,
               title: lang.setAs,
-              subtitle: "${lang.ringtone}, ${lang.notification}, ${lang.alarm}",
+              subtitle: "${lang.ringtone}, ${lang.notification}, ${lang.alarm}, ${lang.videoRingtone}",
               icon: Broken.volume_high,
               onTap: () {
                 NamidaNavigator.inst.closeDialog();
@@ -493,8 +494,23 @@ void showTrackAdvancedDialog({
                       NamidaButton(
                         text: lang.confirm,
                         onTap: () async {
-                          final success = await NamidaChannel.inst.setMusicAs(path: tracks.first.track.path, types: selected.value);
-                          if (success) NamidaNavigator.inst.closeDialog();
+                          // Check if video ringtone is selected
+                          if (selected.contains(SetMusicAsAction.videoRingtone)) {
+                            // Remove videoRingtone from regular types
+                            final audioTypes = selected.value.where((e) => e != SetMusicAsAction.videoRingtone).toList();
+                            
+                            // Set audio types if any
+                            if (audioTypes.isNotEmpty) {
+                              await NamidaChannel.inst.setMusicAs(path: tracks.first.track.path, types: audioTypes);
+                            }
+                            
+                            // Open video picker for video ringtone
+                            NamidaNavigator.inst.closeDialog();
+                            _pickVideoAndSetAsRingtone(colorScheme);
+                          } else {
+                            final success = await NamidaChannel.inst.setMusicAs(path: tracks.first.track.path, types: selected.value);
+                            if (success) NamidaNavigator.inst.closeDialog();
+                          }
                         },
                       ),
                     ],
@@ -516,6 +532,18 @@ void showTrackAdvancedDialog({
                     ),
                   ),
                 );
+              },
+            ),
+          // -- Video Ringtone standalone option
+          if (NamidaFeaturesVisibility.methodSetMusicAs && isSingle)
+            CustomListTile(
+              passedColor: colorScheme,
+              title: lang.videoRingtone,
+              subtitle: lang.videoRingtoneDesc,
+              icon: Broken.video,
+              onTap: () {
+                NamidaNavigator.inst.closeDialog();
+                _pickVideoAndSetAsRingtone(colorScheme);
               },
             ),
           if (tracksUniquedPhysical.isNotEmpty)
@@ -1243,4 +1271,42 @@ class _QuarterCirclePainter extends CustomPainter {
 
   @override
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
+}
+
+void _pickVideoAndSetAsRingtone(Color colorScheme) async {
+  final videoFiles = await NamidaStorage.inst.pickFiles(
+    note: lang.selectVideoForRingtone,
+    multiple: false,
+    memetype: NamidaStorageFileMemeType.video,
+  );
+  if (videoFiles.isNotEmpty) {
+    final videoPath = videoFiles.first;
+    NamidaNavigator.inst.navigateDialog(
+      colorScheme: colorScheme,
+      dialogBuilder: (theme) => CustomBlurryDialog(
+        title: lang.videoRingtone,
+        icon: Broken.video,
+        normalTitleStyle: true,
+        actions: [
+          const CancelButton(),
+          NamidaButton(
+            text: lang.confirm,
+            onTap: () async {
+              final success = await NamidaChannel.inst.setVideoAsRingtone(path: videoPath);
+              if (success) {
+                NamidaNavigator.inst.closeDialog();
+              }
+            },
+          ),
+        ],
+        child: Padding(
+          padding: const EdgeInsets.all(8.0),
+          child: Text(
+            '${lang.selectedVideo}:\n${videoPath.split('/').last}',
+            style: theme.textTheme.bodyMedium,
+          ),
+        ),
+      ),
+    );
+  }
 }
