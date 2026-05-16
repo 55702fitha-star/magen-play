@@ -14,8 +14,11 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
         with:
-          submodules: recursive
           fetch-depth: 0
+
+      - name: Initialize language submodule
+        run: |
+          git submodule update --init external/language
 
       - name: Setup Java
         uses: actions/setup-java@v4
